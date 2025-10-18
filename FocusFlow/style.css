@@ -1,0 +1,221 @@
+﻿html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    width: 100%;
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-x: hidden;
+    animation: gradientShift 30s ease infinite;
+    background: linear-gradient(45deg, #1a1a2e, #162447, #1f4068);
+    background-size: 600% 600%;
+    transition: background 0.5s;
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+h1 {
+    font-size: 2.8rem;
+    margin-top: 2rem;
+    color: #fff;
+    text-align: center;
+}
+
+.settings {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+    margin: 1.5rem 0;
+    color: #fff;
+}
+
+    .settings label {
+        font-size: 1.1rem;
+    }
+
+    .settings input {
+        width: 70px;
+        text-align: center;
+        border: none;
+        border-radius: 6px;
+        padding: 0.5rem;
+        font-size: 1rem;
+        background: #e0e0e0;
+        color: #000;
+    }
+
+.timer-display {
+    font-size: 6rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin: 2rem 0;
+    color: #fff;
+    transition: transform 0.2s;
+}
+
+.timer-pulse {
+    transform: scale(1.05);
+}
+
+button {
+    background: #e94560;
+    border: none;
+    padding: 1rem 2.5rem;
+    color: white;
+    font-size: 1.2rem;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+    button:hover {
+        background: #ff5c7a;
+        transform: scale(1.05);
+    }
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+    font-size: 1.4rem;
+    margin: 2rem 0;
+    flex-wrap: wrap;
+    color: #fff;
+}
+
+.shop {
+    width: 100%;
+    text-align: center;
+    margin: 3rem 0;
+}
+
+    .shop h2 {
+        margin-bottom: 1rem;
+        font-size: 1.8rem;
+        color: #fff;
+    }
+
+.shop-item {
+    display: inline-block;
+    background: rgba(255,255,255,0.1);
+    padding: 1rem 1.5rem;
+    border-radius: 10px;
+    margin: 0.5rem;
+    width: 240px;
+    text-align: center;
+    transition: background 0.25s;
+}
+
+    .shop-item:hover {
+        background: rgba(255,255,255,0.25);
+    }
+
+.footer {
+    text-align: center;
+    padding: 1rem 0;
+    background: rgba(0,0,0,0.2);
+    font-size: 0.9rem;
+    width: 100%;
+    margin-top: auto;
+    color: #fff;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 50%;
+    top: 10%;
+    transform: translateX(-50%);
+    width: 400px;
+    background-color: #1f4068;
+    border-radius: 12px;
+    padding: 2rem;
+    color: #fff;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.close {
+    color: #fff;
+    float: right;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+#previewBody {
+    margin: 1rem 0;
+}
+
+.theme-preview {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 3px solid #fff;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+    .theme-preview:hover {
+        transform: scale(1.2);
+        border-color: #ffcc00;
+    }
+
+.selection {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 3rem;
+    color: #fff;
+}
+
+#themeSelection {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+select, input[type=range] {
+    margin: 0.5rem;
+    padding: 0.3rem;
+    border-radius: 6px;
+}
+
+/* ✨ Floating Points Animation */
+.points-float {
+    position: fixed;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #ffd700;
+    text-shadow: 0 0 10px rgba(255, 255, 100, 0.8);
+    animation: floatUp 2s ease-out forwards;
+    z-index: 9999;
+}
+
+@keyframes floatUp {
+    0% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-100px);
+    }
+}

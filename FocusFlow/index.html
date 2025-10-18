@@ -1,0 +1,67 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusFlow XP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 style="text-align:center;">💜 FocusFlow - Made by Viola Class 9 </h1>
+
+
+    <!-- Focus & Break Timer -->
+    <div class="settings">
+        <label>Focus Time:</label>
+        <input type="number" id="focusHours" min="0" value="0" placeholder="HH"> :
+        <input type="number" id="focusMinutes" min="0" max="59" value="25" placeholder="MM"> :
+        <input type="number" id="focusSeconds" min="0" max="59" value="0" placeholder="SS">
+
+        <label>Break Time (max 10 min):</label>
+        <input type="number" id="breakMinutes" min="0" max="10" value="5" placeholder="MM"> :
+        <input type="number" id="breakSeconds" min="0" max="59" value="0" placeholder="SS">
+    </div>
+
+    <div class="timer-display" id="timer">00:00:00</div>
+    <button id="startBtn">Start Focus</button>
+
+    <!-- Stats -->
+    <div class="stats">
+        <p>🔥 Streak: <span id="streak">0</span></p>
+        <p>💎 Points: <span id="points">0</span></p>
+    </div>
+
+    <!-- Shop -->
+    <div class="shop">
+        <h2>🛍️ Focus Shop</h2>
+        <button class="shop-item" data-cost="50" data-reward="theme">🎨 Unlock Themes (50 pts)</button>
+        <button class="shop-item" data-cost="100" data-reward="music">🎵 Unlock Ambient Music (100 pts)</button>
+    </div>
+
+    <!-- Modal for shop preview -->
+    <div id="previewModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3 id="previewTitle"></h3>
+            <div id="previewBody"></div>
+            <button id="confirmPurchase">Buy / Apply</button>
+        </div>
+    </div>
+
+    <!-- Selection -->
+    <div class="selection">
+        <h2>🎨 Choose Theme</h2>
+        <div id="themeSelection"></div>
+
+        <h2>🎵 Choose Music</h2>
+        <select id="musicSelect"></select>
+        <label>Volume:</label>
+        <input type="range" id="musicVolume" min="0" max="100" value="50">
+        <button id="toggleDayNight">🌞 Toggle Day/Night</button>
+    </div>
+
+    <p class="footer">Your very own personal timer used to focus for hours and your own break intervals!</p>
+
+    <script src="script.js"></script>
+</body>
+</html>
